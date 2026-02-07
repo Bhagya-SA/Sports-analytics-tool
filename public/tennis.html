@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tennis Rules</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and Layout */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('./images/tennis.png');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* Container for the Content */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Title */
+        h2 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Rule Cards */
+        .rule-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .rule-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #27ae60;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        li::before {
+            content: "•";
+            color: #2ecc71;
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            background-color: #27ae60;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #229954;
+        }
+
+        /* Centering the button */
+        .center-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1>Tennis Rules</h1>
+            <p>Understand the fundamental rules of tennis</p>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h2>Rules of Tennis</h2>
+
+        <!-- Rule Cards -->
+        <div class="rule-card">
+            <h3>1. Court and Equipment</h3>
+            <ul>
+                <li>A tennis match is played on a rectangular court divided by a net.</li>
+                <li>The court can be grass, clay, or hard surface, depending on the tournament.</li>
+                <li>Players use rackets to hit a felt-covered rubber ball.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>2. Match Structure</h3>
+            <ul>
+                <li>A match is played in sets. The first player to win 6 games (with at least a 2-game lead) wins a set.</li>
+                <li>Professional matches are best-of-3 sets (women) or best-of-5 sets (men).</li>
+                <li>A tiebreaker game is played if both players reach 6-6 in a set.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>3. Serving</h3>
+            <ul>
+                <li>The server must stand behind the baseline and hit the ball diagonally into the service box.</li>
+                <li>Each player serves for an entire game, alternating between games.</li>
+                <li>A "fault" occurs if the serve does not land in the correct service box or hits the net.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>4. Scoring</h3>
+            <ul>
+                <li>A game is scored as: 0 (love), 15, 30, 40, and game point.</li>
+                <li>If both players reach 40, it’s called "deuce." A player must win two consecutive points to win the game.</li>
+                <li>Winning a set requires winning 6 games with a 2-game lead.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>5. Ball in Play</h3>
+            <ul>
+                <li>The ball must bounce within the court boundaries to remain in play.</li>
+                <li>If the ball lands on the line, it is considered "in."</li>
+                <li>Players can hit the ball before it bounces (volley) except on the serve.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>6. Faults and Penalties</h3>
+            <ul>
+                <li>Common faults include double faults on serves, stepping over the baseline, and hitting the net.</li>
+                <li>Players lose a point if the ball lands outside the court or fails to clear the net.</li>
+                <li>Unsportsmanlike conduct can result in warnings, point penalties, or match disqualification.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="center-button">
+        <!-- Button to go back to main.html -->
+        <a href="main.html" class="btn">Go to Main Page</a>
+
+        <!-- Button to go to another page -->
+        <a href="anotherpage.html" class="btn" style="margin-left: 10px;">Go to Another Page</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Tennis Rules. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

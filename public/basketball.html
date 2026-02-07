@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Rules</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and Layout */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('./images/football.png');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* Container for the Content */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Title */
+        h2 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Rule Cards */
+        .rule-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .rule-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #2980b9;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        li::before {
+            content: "•";
+            color: #3498db;
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            background-color: #3498db;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        /* Centering the button */
+        .center-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1>Basketball Rules</h1>
+            <p>Understand the fundamental rules of basketball</p>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h2>Rules of Basketball</h2>
+
+        <!-- Rule Cards -->
+        <div class="rule-card">
+            <h3>1. Teams and Players</h3>
+            <ul>
+                <li>A basketball team consists of five players on the court at any given time.</li>
+                <li>Each team has a coach and up to seven substitutes on the bench.</li>
+                <li>Players must wear numbered jerseys, usually between 4 and 15, which are visible at all times.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>2. Objective of the Game</h3>
+            <ul>
+                <li>The primary objective of basketball is to score by shooting the ball into the opponent's hoop.</li>
+                <li>The team with the most points at the end of the game wins.</li>
+                <li>Each field goal is worth 2 points, except when made behind the three-point line, in which case it is worth 3 points.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>3. Duration of the Game</h3>
+            <ul>
+                <li>Professional basketball games are divided into four quarters, each lasting 12 minutes in the NBA (10 minutes in FIBA games).</li>
+                <li>If the game is tied at the end of regulation, overtime periods of 5 minutes are played until a winner is determined.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>4. Dribbling and Passing</h3>
+            <ul>
+                <li>Players must dribble (bounce the ball) while moving. If they stop dribbling and then start again, it is called a "double dribble" and results in a turnover.</li>
+                <li>The ball can also be passed to teammates. A successful pass occurs when a player catches the ball without traveling or committing a foul.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>5. Fouls</h3>
+            <ul>
+                <li>Fouls occur when a player makes illegal physical contact with an opponent, such as pushing, hitting, or blocking with excessive force.</li>
+                <li>After a player accumulates five fouls (or six in the NBA), they are disqualified from the game.</li>
+                <li>Free throws are awarded to players who are fouled while shooting or as a result of team fouls.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>6. Traveling</h3>
+            <ul>
+                <li>Traveling occurs when a player takes more than two steps without dribbling the ball.</li>
+                <li>This is a violation and results in a turnover, giving the opposing team possession of the ball.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="center-button">
+        <!-- Button to go back to main.html -->
+        <a href="main.html" class="btn">Go to Main Page</a>
+
+        <!-- Button to go to another page -->
+        <a href="anotherpage.html" class="btn" style="margin-left: 10px;">Go to Another Page</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Basketball Rules. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

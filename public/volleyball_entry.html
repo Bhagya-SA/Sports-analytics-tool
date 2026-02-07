@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player Statistics Entry</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Enter Player Statistics</h1>
+    <form id="player-form">
+      
+      <div class="teams-container">
+        
+        <div class="team-section" id="teamA-section">
+          <h2 class="team-header">Team A</h2>
+          <div id="teamA-players" class="player-container">
+            
+          </div>
+        </div>
+
+        
+        <div class="team-section" id="teamB-section">
+          <h2 class="team-header">Team B</h2>
+          <div id="teamB-players" class="player-container">
+            
+          </div>
+        </div>
+      </div>
+
+    
+      <button type="submit" class="submit-btn">Continue</button>
+    </form>
+
+    
+    <button onclick="goBack()" class="submit-btn">Back to Volleyball Rules</button>
+  </div>
+
+  <script>
+    
+    function generatePlayerFields(teamId, teamName) {
+      const teamContainer = document.getElementById(teamId);
+      for (let i = 1; i <= 6; i++) {
+        const playerCard = document.createElement('div');
+        playerCard.classList.add('player-card');
+        playerCard.innerHTML = `
+          <h3>Player ${i}</h3>
+          <input type="text" name="${teamName}-player${i}-name" placeholder="Name" required>
+          <input type="text" name="${teamName}-player${i}-position" placeholder="Position" required>
+          <input type="number" name="${teamName}-player${i}-kills" placeholder="Kills" min="0">
+          <input type="number" name="${teamName}-player${i}-digs" placeholder="Digs" min="0">
+          <input type="number" name="${teamName}-player${i}-aces" placeholder="Aces" min="0">
+          <input type="number" name="${teamName}-player${i}-blocks" placeholder="Blocks" min="0">
+          <input type="number" name="${teamName}-player${i}-errors" placeholder="Errors" min="0">
+          <input type="number" name="${teamName}-player${i}-attack-attempts" placeholder="Attack Attempts" min="0">
+        `;
+        teamContainer.appendChild(playerCard);
+      }
+    }
+
+    generatePlayerFields('teamA-players', 'teamA');
+    generatePlayerFields('teamB-players', 'teamB');
+
+  
+    document.getElementById('player-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const formData = new FormData(event.target);
+      const teamAStats = [];
+      const teamBStats = [];
+
+      
+      for (let i = 1; i <= 6; i++) {
+        teamAStats.push({
+          team: 'Team A',
+          name: formData.get(`teamA-player${i}-name`),
+          position: formData.get(`teamA-player${i}-position`),
+          kills: +formData.get(`teamA-player${i}-kills`),
+          digs: +formData.get(`teamA-player${i}-digs`),
+          aces: +formData.get(`teamA-player${i}-aces`),
+          blocks: +formData.get(`teamA-player${i}-blocks`),
+          errors: +formData.get(`teamA-player${i}-errors`),
+          attackAttempts: +formData.get(`teamA-player${i}-attack-attempts`),
+        });
+      }
+
+      
+      for (let i = 1; i <= 6; i++) {
+        teamBStats.push({
+          team: 'Team B',
+          name: formData.get(`teamB-player${i}-name`),
+          position: formData.get(`teamB-player${i}-position`),
+          kills: +formData.get(`teamB-player${i}-kills`),
+          digs: +formData.get(`teamB-player${i}-digs`),
+          aces: +formData.get(`teamB-player${i}-aces`),
+          blocks: +formData.get(`teamB-player${i}-blocks`),
+          errors: +formData.get(`teamB-player${i}-errors`),
+          attackAttempts: +formData.get(`teamB-player${i}-attack-attempts`),
+        });
+      }
+
+      const playerData = { teamA: teamAStats, teamB: teamBStats };
+
+      fetch('http://localhost:3000/player-entry', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ players: playerData }),
+      })
+        .then(response => response.json())
+        .then(() => {
+          window.location.href = 'performance.html';  
+        })
+        .catch(error => {
+          alert('Error saving player statistics');
+          console.error(error);
+        });
+    });
+
+    
+    function goBack() {
+      window.location.href = 'volleyball rules.html';
+    }
+  </script>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #87CEEB, #f0f8ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .form-container {
+    max-width: 800px;
+    width: 100%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  h1, h2 {
+    margin: 0 0 20px;
+    color: #343333;
+  }
+
+  .teams-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .team-section {
+    flex: 1 1 45%;
+    background: #f7f9fc;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .team-header {
+    margin-bottom: 15px;
+    color: #007bff;
+  }
+
+  .player-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .player-card {
+    background: #e6f7ff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    color :aqua;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  input {
+    width: 100%;
+    padding: 6px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  button:hover {
+    background: #0056b3;
+  }
+</style>

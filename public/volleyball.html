@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volleyball Rules</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and Layout */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('./images/volleyball.png');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* Container for the Content */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Title */
+        h2 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Rule Cards */
+        .rule-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .rule-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #e67e22;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        li::before {
+            content: "•";
+            color: #f39c12;
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            background-color: #e67e22;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #d35400;
+        }
+
+        /* Centering the button */
+        .center-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1>Volleyball Rules</h1>
+            <p>Understand the fundamental rules of volleyball</p>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h2>Rules of Volleyball</h2>
+
+        <!-- Rule Cards -->
+        <div class="rule-card">
+            <h3>1. Team Composition</h3>
+            <ul>
+                <li>A volleyball team consists of six players on the court at any given time.</li>
+                <li>Teams can have additional players as substitutes.</li>
+                <li>Players rotate positions clockwise after winning a rally while serving.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>2. Match Format</h3>
+            <ul>
+                <li>A standard match is played in a best-of-five sets format.</li>
+                <li>The first team to score 25 points (with at least a 2-point lead) wins a set.</li>
+                <li>The fifth set, if needed, is played to 15 points.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>3. Scoring</h3>
+            <ul>
+                <li>Points are scored through rallies (rally point system).</li>
+                <li>Teams earn a point if the ball lands in the opponent’s court or if the opponent commits a fault.</li>
+                <li>A fault includes violations like touching the net or a double hit.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>4. Ball Contact</h3>
+            <ul>
+                <li>Each team is allowed up to three touches to return the ball to the opponent’s court.</li>
+                <li>A player cannot hit the ball twice consecutively.</li>
+                <li>The ball can be played with any part of the body, but catching or throwing is not allowed.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>5. Service Rules</h3>
+            <ul>
+                <li>The serve must be made from behind the end line.</li>
+                <li>The ball must clear the net without touching it (unless it lands in the opponent’s court).</li>
+                <li>The server rotates after each point won.</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>6. Net Violations</h3>
+            <ul>
+                <li>Players cannot touch the net while the ball is in play.</li>
+                <li>The ball must not touch the antenna or go outside it when crossing the net.</li>
+                <li>Blocking or attacking a serve from the front row is not allowed.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="center-button">
+        <!-- Button to go back to main.html -->
+        <a href="main.html" class="btn">Go to Main Page</a>
+
+        <!-- Button to go to another page -->
+        <a href="./volleyball_entry.html" class="btn" style="margin-left: 10px;">Go to Another Page</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Volleyball Rules. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
